@@ -1,0 +1,2 @@
+* Stats page
+* Game page
